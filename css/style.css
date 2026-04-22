@@ -1,0 +1,26 @@
+body { 
+    font-family: 'Montserrat', sans-serif; 
+    background-color: #FAF6F1; 
+    color: #4A3E37; 
+}
+
+h1, h2, h3, .font-serif { 
+    font-family: 'Cormorant Garamond', serif; 
+    font-weight: 600; 
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+.bg-sage { 
+    background-color: #9FAF9A; 
+}
+
+.text-sage { 
+    color: #82947E; 
+}
+
+.border-sage { 
+    border-color: #9FAF9A; 
+}

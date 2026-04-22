@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Cake | Artisan Patisserie</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full bg-[#FAF6F1]/90 backdrop-blur-sm z-50 border-b border-[#EADDCA]">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-serif text-[#6F4E37] tracking-tight">The Daily <span class="font-light text-[#A67B5B]">Cake</span></a>
+            
+            <ul class="hidden md:flex space-x-10 text-sm tracking-widest uppercase text-[#6F4E37]/80">
+                <li><a href="#beranda" class="hover:text-[#6F4E37] transition duration-300">Beranda</a></li>
+                <li><a href="#tentang" class="hover:text-[#6F4E37] transition duration-300">Tentang Kami</a></li>
+                <li><a href="#layanan" class="hover:text-[#6F4E37] transition duration-300">Layanan</a></li>
+                <li><a href="#kontak" class="hover:text-[#6F4E37] transition duration-300">Kontak</a></li>
+            </ul>
+            
+            <a href="#kontak" class="text-sm px-6 py-2.5 bg-[#6F4E37] text-white rounded-full hover:bg-[#A67B5B] transition duration-300">Pesan</a>
+        </div>
+    </nav>
+
+    <header id="beranda" class="relative pt-24 min-h-screen flex items-center bg-[#F3E5DC]">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 z-10 text-center md:text-left">
+                <p class="text-sm uppercase tracking-widest text-sage">Freshly Made Every Morning</p>
+                <h1 class="text-6xl md:text-8xl text-[#6F4E37] leading-tight">Rasa <br>Bercerita</h1>
+                <p class="text-lg text-[#6F4E37]/80 max-w-md mx-auto md:mx-0 font-light leading-relaxed">Karena setiap hari punya ceritanya sendiri, dan setiap cerita layak ditemani sepotong cake yang lembut.</p>
+                <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#layanan" class="inline-block px-10 py-4 bg-[#6F4E37] text-white rounded-full text-sm tracking-widest uppercase hover:bg-[#A67B5B] transition">Eksplor Menu</a>
+                    <a href="#tentang" class="inline-block px-10 py-4 border border-[#6F4E37] text-[#6F4E37] rounded-full text-sm tracking-widest uppercase hover:bg-white/50 transition">Cerita Kami</a>
+                </div>
+            </div>
+            <div class="relative flex justify-center items-center">
+                <div class="absolute w-[120%] h-[120%] bg-[#E8D9CE] rounded-full opacity-70 -z-10"></div>
+                <img src="assets/images/lgck.png" alt="Signature Cake" class="w-full max-w-md object-contain drop-shadow-2xl">
+            </div>
+        </div>
+    </header>
+
+    <section id="tentang" class="py-28 px-6 bg-white">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-5 gap-16 items-center">
+            <div class="md:col-span-2 rounded-2xl overflow-hidden shadow-lg aspect-[3/4]">
+                <img src="assets/images/lg.png" alt="Dapur Kami" class="w-full h-full object-cover">
+            </div>
+            <div class="md:col-span-3 space-y-8">
+                <h2 class="text-5xl md:text-6xl text-[#6F4E37]">Di Mana Rasa <br>Mulai Bercerita</h2>
+                <div class="space-y-4 text-lg text-[#4A3E37]/80 font-light leading-relaxed">
+                    <p class="font-medium text-sage">The Daily Cake lahir dari sebuah keyakinan bahwa setiap potong kue memiliki narasi. Kami mengkurasi bahan organik premium dan teknik artisan untuk menciptakan tekstur yang bicara tentang kualitas. Bagi kami, memanggang bukan sekadar rutinitas, melainkan cara kami merayakan cerita hidup Anda—satu potong manis di setiap waktu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-28 px-6 bg-[#FAF6F1]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
+                <h2 class="text-5xl md:text-6xl text-[#6F4E37]">Koleksi Manis Kami</h2>
+                <p class="text-lg text-[#4A3E37]/80 font-light">Dibuat fresh setiap hari, hanya untuk Anda.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-[#EADDCA] group hover:border-[#6F4E37] transition duration-300">
+                    <div class="aspect-square rounded-2xl overflow-hidden mb-6">
+                        <img src="assets/images/raibow cake.jpg" alt="Rainbow Cake" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl text-[#6F4E37] mb-2">Rainbow Cake</h3>
+                    <p class="text-sm text-[#4A3E37]/80 font-light mb-4">Lapis lembut vanilla dengan gradasi pelangi yang cantik dan cream cheese premium yang ringan</p>
+                    <a href="#" class="text-xs font-bold uppercase text-sage tracking-widest hover:text-[#6F4E37]">Lihat Semua →</a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-[#EADDCA] group hover:border-[#6F4E37] transition duration-300">
+                    <div class="aspect-square rounded-2xl overflow-hidden mb-6">
+                        <img src="assets/images/peach cake.jpg" alt="Peach Cake" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl text-[#6F4E37] mb-2">Peach Cake</h3>
+                    <p class="text-sm text-[#4A3E37]/80 font-light mb-4">Perpaduan lembut sponge cake dengan potongan buah peach segar dan krim manis yang menenangkan</p>
+                    <a href="#" class="text-xs font-bold uppercase text-sage tracking-widest hover:text-[#6F4E37]">Lihat Semua →</a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-[#EADDCA] group hover:border-[#6F4E37] transition duration-300">
+                    <div class="aspect-square rounded-2xl overflow-hidden mb-6">
+                        <img src="assets/images/strawberyy.jpg" alt="Strawberry Cake" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl text-[#6F4E37] mb-2">Strawberry Cakes</h3>
+                    <p class="text-sm text-[#4A3E37]/80 font-light mb-4">Kelezatan stroberi segar di setiap lapisan krim lembut untuk momen spesial yang penuh cinta</p>
+                    <a href="#" class="text-xs font-bold uppercase text-sage tracking-widest hover:text-[#6F4E37]">Lihat Semua →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="py-28 px-6 bg-white border-t border-[#EADDCA]">
+        <div class="max-w-5xl mx-auto text-center space-y-12">
+            <div class="space-y-4">
+                <h2 class="text-5xl md:text-6xl text-[#6F4E37]">Mari Berbincang.</h2>
+                <p class="text-lg text-[#4A3E37]/80 font-light max-w-xl mx-auto">Kami siap membantu pesanan spesial Anda melalui platform pilihan Anda.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="https://wa.me/6281352257693" target="_blank" class="flex flex-col items-center p-8 bg-[#FAF6F1] rounded-3xl border border-[#EADDCA] hover:border-[#25D366] transition-all group">
+                    <div class="text-3xl mb-4 group-hover:scale-110 transition" >
+                        <i class="fab fa-whatsapp text-4xl text-[#25D366]"></i>
+                    </div>
+                    <span class="font-serif text-2xl text-[#6F4E37]">WhatsApp</span>
+                    <p class="text-sm text-[#4A3E37]/60 mt-2">Respon cepat & pemesanan</p>
+                </a>
+
+                <a href="https://instagram.com/asruri_02" target="_blank" class="flex flex-col items-center p-8 bg-[#FAF6F1] rounded-3xl border border-[#EADDCA] hover:border-[#E1306C] transition-all group">
+                    <div class="text-3xl mb-4 group-hover:scale-110 transition">
+                        <i class="fab fa-instagram text-4xl text-[#E1306C]"></i>
+                    </div>
+                    <span class="font-serif text-2xl text-[#6F4E37]">Instagram</span>
+                    <p class="text-sm text-[#4A3E37]/60 mt-2">Lihat galeri terbaru kami</p>
+                </a>
+
+                <a href="https://mail.google.com/mail/asruri2005@gmail.com" class="flex flex-col items-center p-8 bg-[#FAF6F1] rounded-3xl border border-[#EADDCA] hover:border-[#6F4E37] transition-all group">
+                    <div class="text-3xl mb-4 group-hover:scale-110 transition">
+                        <i class="far fa-envelope text-4xl text-[#6F4E37]"></i>
+                    </div>
+                    <span class="font-serif text-2xl text-[#6F4E37]">Email</span>
+                    <p class="text-sm text-[#4A3E37]/60 mt-2">Kerjasama & info detail</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 bg-[#FAF6F1] border-t border-[#EADDCA] text-center">
+        <div class="max-w-7xl mx-auto space-y-4">
+            <a href="#" class="text-2xl font-serif text-[#6F4E37]">The Daily Cake</a>
+            <p class="text-xs tracking-widest text-[#4A3E37]/60 uppercase">&copy; 2026. Asruri Anjani</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
